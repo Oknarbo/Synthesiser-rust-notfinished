@@ -1,0 +1,28 @@
+# Rust
+target/
+Cargo.lock
+
+# Logs
+*.log
+*.log.*
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Audio files (if any)
+*.wav
+*.mp3
+*.flac
+*.ogg

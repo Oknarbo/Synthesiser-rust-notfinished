@@ -1,0 +1,14 @@
+[package]
+name = "unimatrix"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpal = "0.16.0"
+hound = "3.5.1"
+midir = "0.10.2"
+rodio = "0.21.1"
+
+[[bin]]
+name = "test_midi"
+path = "src/test_midi.rs"
